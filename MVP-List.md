@@ -13,8 +13,8 @@
 * Logged in users can find Friends by searching in Database of created users by FName, LName, or email.
 
 ### 5. Comments on runs
-* Logged in users can Log workouts.
-* Fill our Form which requires Name Date and Activity.
+* Logged in users can comment on others users status'.
+* Logged in users can comment on other users comments.
 
 ### 6. Dashboard that tracks Completed Runs
 * Logged in users have access to Dashboard that shows recent workouts, recent routes, and lifetime Stats of all complete runs combined.
