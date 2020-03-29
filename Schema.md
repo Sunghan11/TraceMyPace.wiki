@@ -48,13 +48,16 @@
 |id         | integer | not null, primary key|
 |body       | string  | not null | not null |
 |author_id  | integer | not null | not null, indexed, foreign_key|
-|parent_comment_id | string  | not null, foreign_key|
+|status_id  | integer | not null | not null, indexed, foreign_key |
+|parent_comment_id | integer  | not null, indexed, foreign_key|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 * add_index to `author_id`
 * add_index to `parent_comment_id`
 * `author_id` references `users`
+* `status_id` references `comments`
 * `parent_comment_id` references `comments`
+
 
  ## `dashboard`
 |column name|data type|details|
