@@ -1,0 +1,109 @@
+```javascript
+{
+  entities: {
+    comments: {
+      1: {
+        id: 1,
+        body: "splaaaaaaaaaaaaashhhh. That route was easy",
+        authorId: 2,
+        routeId: 3,
+      },
+      2: {
+        id: 2,
+        body: "I am the King of routes",
+        authorId: 1,
+        routeId: 3,
+      },
+      3: {
+        id: 3,
+        body: "Are you the GOAT?",
+        authorId: 3,
+        routeId: 1,
+      }
+      4: {
+        id: 4,
+        body: "... ...",
+        authorId: 4,
+        routeId: 1,
+      }
+      5: {
+        id: 5,
+        body: "Most Dominant coming through",
+        authorId: 1,
+        routeId: 1,
+      }
+      6: {
+        id: 6,
+        body: "Just ran 6 circles around here",
+        authorId: 3,
+        routeId: 2,
+      }
+    },
+    users: {
+      1: {
+        id: 1,
+        email: "www.shaqattack@gmail.com"
+        fname: "Shaquille",
+        lname: "O'Neal",
+        gender: "M",
+        location: "United States",
+        birth_date: "03/06/1972",
+        authoredCommentsIds: [1],
+      },
+      2: {
+        id: 2,
+        email: "www.BabyFacedAssassin@gmail.com"
+        fname: "Stephen",
+        lname: "Curry",
+        gender: "M",
+        location: "United States",
+        birth_date: "03/14/1988",        
+        authoredCommentsIds: [3],        
+      },
+      3: {
+        id: 3,
+        email: "www.theGOAT@gmail.com",
+        fname: "Michael",
+        lname: "Jordan",
+        gender: "M",
+        location: "United States",
+        birth_date: "02/17/1963",        
+        authoredCommentsIds: [1, 2],        
+      },
+      4: {
+        id: 4,
+        email: "www.theKING@gmail.com",
+        fname: "Lebron",
+        lname: "James",
+        gender: "M",
+        location: "United States",
+        birth_date: "12/30/1984",        
+        authoredCommentsIds: [1],        
+      },
+    routes: {
+      1: {
+        id: 1,
+        name: "Lakers United",
+        creatorId: [4],        
+      },
+      2: {
+        id: 2,
+        name: "The Greatest Route Of All Time",
+        creatorId: [3],          
+      },
+      3: {
+        id: 3,
+        name: "Windy City Trails",
+        creatorId: [2],        
+      },
+    },
+  ui: {
+    loading: true/false,
+    modal "login_screen",
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    commentForm: ["commentbody cannot be blank"],
+  },
+  session: { currentUserId: 2 }
+}
