@@ -3,7 +3,8 @@
 # API Endpoints
 
 ## `users`
-* GET /api/users - returns the user's information
+* GET /api/users/user - returns the user's information
+* GET /api/users/route
 * POST /api/users - sign up
 
 ## `session`
@@ -14,13 +15,14 @@
 * POST /api/route - creates a users route
 
 ## `friends`
-* GET /api/friends - return the friends information
-* POST /api/friend - add friend to account
+* GET /api/friends/:id - return the friends information
+* POST /api/friend/:id - add friend to account
 * DELETE /api/friend - delete a users current friend
 
 ## `comments`
-* POST /api/comment - create a comment
-* PATCH /api/comment - edit users own comment
+* POST /api/comments - create a comment
+* PATCH /api/comment/:id - edit users own comment
 
-## `dashboard`
-* GET /api/dashboards -Return users dashboard 
+## `status`
+* GET /api/status - return users status'
+* POST /api/status - creates a status
