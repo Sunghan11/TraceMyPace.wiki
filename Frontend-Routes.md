@@ -18,18 +18,13 @@ The following routes, defined in `App`, will render the main component and the c
   * `ProfileComponent`
     * `ActivityFeed`
       * `StatusIndex`
-        * `CommentIndexItem`
+      * `Comments`
     * `UserDashboard`
       * `RoutesIndex`
-        * `RouteIndexItem`
-     
-* `/routes`
-  * `RoutesStatus`
-  * `Comments`
+* `/routes/create`
+  * `RouteForm`
 * `/friends`
-  * `FriendsIndex`  
-* `/dashboard`
-  * `RoutesIndex`
+  * `FriendsIndex`
   
   
 
