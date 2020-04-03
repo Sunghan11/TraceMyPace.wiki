@@ -47,7 +47,7 @@
         lname: "O'Neal",
         gender: "M",
         location: "United States",
-        birth_date: "03/06/1972",
+        birthDate: "03/06/1972",
         authoredCommentsIds: [1],
       },
       2: {
@@ -57,7 +57,7 @@
         lname: "Curry",
         gender: "M",
         location: "United States",
-        birth_date: "03/14/1988",        
+        birthDate: "03/14/1988",        
         authoredCommentsIds: [3],        
       },
       3: {
@@ -67,7 +67,7 @@
         lname: "Jordan",
         gender: "M",
         location: "United States",
-        birth_date: "02/17/1963",        
+        birthDate: "02/17/1963",        
         authoredCommentsIds: [1, 2],        
       },
       4: {
@@ -77,24 +77,47 @@
         lname: "James",
         gender: "M",
         location: "United States",
-        birth_date: "12/30/1984",        
+        birthDate: "12/30/1984",        
         authoredCommentsIds: [1],        
       },
+    },
     routes: {
       1: {
         id: 1,
         name: "Lakers United",
-        creatorId: [4],        
+        creatorId: 4,        
       },
       2: {
         id: 2,
         name: "The Greatest Route Of All Time",
-        creatorId: [3],          
+        creatorId: 3,          
       },
       3: {
         id: 3,
         name: "Windy City Trails",
-        creatorId: [2],        
+        creatorId: 2,        
+      },
+    },
+    status: {
+      1: {
+        id: 1,
+        body: "I'm feeling like a King today!",
+        authorId: 4,
+      },
+      2: {
+        id: 2,
+        body: "I'm feeling like a GOAT today!",
+        authorId: 3,
+      },
+      3: {
+        id: 3,
+        body: "Barbecue chicken alert!",
+        authorId: 1,
+      },
+      1: {
+        id: 4,
+        body: "I CAN DO ALL THINGS!",
+        authorId: 2,
       },
     },
   ui: {
@@ -103,7 +126,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    commentForm: ["commentbody cannot be blank"],
+    commentForm: ["comment body cannot be blank"],
   },
   session: { currentUserId: 2 }
 }
