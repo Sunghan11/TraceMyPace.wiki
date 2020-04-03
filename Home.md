@@ -1,6 +1,6 @@
-Welcome to the PlotMyTrot wiki!
+Welcome to the LogMyJog wiki!
 
-## PlotMyTrot Design Documents
+## LogMyJog Design Documents
 * [MVP List](https://github.com/Sunghan11/PlotMyTrot/wiki/MVP-List)
 * [Schema](https://github.com/Sunghan11/PlotMyTrot/wiki/Schema)
 * [Sample State](https://github.com/Sunghan11/PlotMyTrot/wiki/Schema)
