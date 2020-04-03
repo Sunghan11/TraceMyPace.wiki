@@ -21,5 +21,6 @@
 ### 6. Comments on runs (4/15/2020, 1 day)
 * Logged in users can comment on others users status'
 * Logged in users can comment on other users comments
+* Logged in users can comment on other routes.
 
 ### 7. Production READEME (4/16/2020, 1 day)
