@@ -21,6 +21,7 @@
 |id         | integer | not null, primary key|
 |name       | string  | not null|
 |user_id    | string  | not null, indexed, foreign_key|
+|activity   | string  | not null|
 |start_location| string | not null|
 |end_location| string | not null|
 |route_map  | string  | not null|
@@ -67,7 +68,7 @@
 |-----------|---------|-------|
 |id         | integer | not null, primary key|
 |user_id    | string  | not null, indexed, foreign_key|
-|status     | string  |
+|status     | string  |      |
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 
