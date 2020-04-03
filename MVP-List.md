@@ -18,7 +18,7 @@
 * Logged in users have access to Dashboard that shows recent workouts, recent routes, and lifetime Stats of all complete runs combined
 * Logged in users can post status
 
-### 6. Comments on runs (4/13/2020, 1 day)
+### 6. Comments on runs (4/15/2020, 1 day)
 * Logged in users can comment on others users status'
 * Logged in users can comment on other users comments
 
