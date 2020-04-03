@@ -6,18 +6,21 @@
         id: 1,
         body: "splaaaaaaaaaaaaashhhh. That route was easy",
         authorId: 2,
+        statusId: ,
         routeId: 3,
       },
       2: {
         id: 2,
         body: "I am the King of routes",
         authorId: 1,
+        statusId:  ,
         routeId: 3,
       },
       3: {
         id: 3,
         body: "Are you the GOAT?",
         authorId: 3,
+        statusId:  ,
         routeId: 1,
       }
       4: {
@@ -85,16 +88,22 @@
       1: {
         id: 1,
         name: "Lakers United",
+        distance: '2',
+        activity: "run",
         creatorId: 4,        
       },
       2: {
         id: 2,
         name: "The Greatest Route Of All Time",
+        distance: '6',
+        activity: "run",
         creatorId: 3,          
       },
       3: {
         id: 3,
         name: "Windy City Trails",
+        distance: '3',
+        activity: "run",
         creatorId: 2,        
       },
     },
