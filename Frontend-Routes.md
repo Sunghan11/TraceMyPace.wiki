@@ -3,7 +3,7 @@
   * `App`
     * `NavBar`
     * `Main Component`
-    * Footer
+    * `Footer`
 
 ### Routes
 The following routes, defined in `App`, will render the main component and the components nested inside of that.
@@ -16,6 +16,13 @@ The following routes, defined in `App`, will render the main component and the c
   * `SessionForm`
 * `/users/:userId`
   * `ProfileComponent`
+    * `ActivityFeed`
+      * `StatusIndex`
+        * `CommentIndexItem`
+    * `UserDashboard`
+      * `RoutesIndex`
+        * `RouteIndexItem`
+     
 * `/routes`
   * `RoutesStatus`
   * `Comments`
