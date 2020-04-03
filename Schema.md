@@ -12,7 +12,6 @@
 |session_token|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -22,6 +21,10 @@
 |id         | integer | not null, primary key|
 |name       | string  | not null|
 |user_id    | string  | not null, indexed, foreign_key|
+|start_location| string | not null|
+|end_location| string | not null|
+|route_map  | string  | not null|
+|distance   | integer | not null|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 
@@ -33,7 +36,7 @@
 |-----------|---------|-------|
 |id         | integer | not null, primary key|
 |requester_id| string  | not null, indexed, foreign_key|
-|requested_friend_id| string  | not null, indexed, foreign_key|
+|requestee_id| string  | not null, indexed, foreign_key|
 |status     | string  | not null, default: "pending"|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
@@ -49,7 +52,7 @@
 |body       | string  | not null | not null |
 |author_id  | integer | not null | not null, indexed, foreign_key|
 |status_id  | integer | not null | not null, indexed, foreign_key |
-|parent_comment_id | integer  | not null, indexed, foreign_key|
+|parent_comment_id | integer  | indexed, foreign_key|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 * add_index to `author_id`
@@ -59,7 +62,7 @@
 * `parent_comment_id` references `comments`
 
 
- ## `dashboard`
+ ## `status`
 |column name|data type|details|
 |-----------|---------|-------|
 |id         | integer | not null, primary key|
